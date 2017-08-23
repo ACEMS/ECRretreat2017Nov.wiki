@@ -10,3 +10,4 @@ Copy and paste the template below to generate your profile
 * **Position**: Postdoctoral fellow
 * **Website**: http://website.com
 * **Github**: [@username](https://github.com/username)
+* **Bio**: I am me
