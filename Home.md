@@ -1,4 +1,4 @@
 # ECR Retreat Programme 2017
 ---
-Monday
+## Monday
 * 8:00 - 9:00: Breakfast
