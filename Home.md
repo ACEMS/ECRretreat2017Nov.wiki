@@ -1,7 +1,7 @@
 # ECR Retreat Programme 2017
 ---
 ## Sunday
-* 18:00 - Late \ Welcome Drinks / Dinner
+* 18:00 - Late | Welcome Drinks / Dinner
 ## Monday
 * 8:00 - 9:00: \ Breakfast
 * 9:00 - 10:00: \ Open + Ice Breaker + Project Discussion (Bring 3 things you wish to share about your research and yourself)
