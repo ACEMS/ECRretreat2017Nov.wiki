@@ -1,5 +1,4 @@
 # ECR Retreat Programme 2017 (Preliminary Draft)
----
 ## Sunday
 * 18:00 - Late: Welcome Drinks / Dinner
 ## Monday
