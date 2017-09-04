@@ -17,7 +17,7 @@
 | 18:00 | 19:00 | BBQ & Games on the Beach^*| 
 | 19:00 | Late | Free Time |    
 
-* Cross over with student retreat   
+\* Cross over with student retreat   
    
 ## Tuesday
 * 8:00 - 9:00: Breakfast
