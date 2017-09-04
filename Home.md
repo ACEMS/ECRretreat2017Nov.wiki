@@ -8,15 +8,16 @@
 | 9:00 | 10:00 | Open + Ice Breaker + Project Discussion (Bring 3 things you wish to share about your research and yourself) | 
 | 10:00 | 11:00 | Work on Project Collaborations | 
 | 11:00 | 12:00 | Work on Project Collaborations |
-| 12:00 | 13:00 | Lunch^* |
+| 12:00 | 13:00 | Lunch* |
 | 13:00 | 14:00 | Scheduled Focus Group Session (Optional) | 
 | 14:00 | 15:00 | Work on Project Collaborations | 
 | 15:00 | 16:00 | Work on Project Collaborations | 
-| 16:00 | 17:00 | BBQ & Games on the Beach^*| 
-| 17:00 | 18:00 | BBQ & Games on the Beach^*| 
+| 16:00 | 17:00 | BBQ & Games on the Beach*| 
+| 17:00 | 18:00 | BBQ & Games on the Beach*| 
 | 18:00 | 19:00 | BBQ & Games on the Beach^*| 
-| 19:00 | Late | Free Time | 
-^* Cross over with student retreat   
+| 19:00 | Late | Free Time |    
+
+* Cross over with student retreat   
    
 ## Tuesday
 * 8:00 - 9:00: Breakfast
