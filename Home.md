@@ -6,11 +6,11 @@
 | Start | End     | Activity    |
 | :---- | :------ | :---------- |
 | 9:00 | 10:00 | Open + Ice Breaker + Project Discussion (Bring 3 things you wish to share about your research and yourself) | 
-| 10:00 | 11:00 | Work on Project Collaborations | 
+| 10:00 | 11:00 | Work on Collaborative Projects | 
 | 11:00 | 12:00 | "..." |
 | 12:00 | 13:00 | Lunch* |
 | 13:00 | 14:00 | Scheduled Focus Group Session (Optional) | 
-| 14:00 | 15:00 | Work on Project Collaborations | 
+| 14:00 | 15:00 | Work on Collaborative Projects | 
 | 15:00 | 16:00 | "..." | 
 | 16:00 | 17:00 | BBQ & Games on the Beach* | 
 | 17:00 | 18:00 |  "..." | 
@@ -22,10 +22,10 @@
 ## Tuesday
 * 8:00 - 9:00: Breakfast
 * 9:00 - 10:00: Speed Dating with PhD Students
-* 10:00 - 12:00: Unconference Project Collaborations
+* 10:00 - 12:00: Work on Collaborative Projects
 * 12:00 - 13:00: Lunch
 * 13:00 - 14:00: IP and Research in Maths & Stats
-* 14:00 - 17:00: Unconference Project Collaborations
+* 14:00 - 17:00: Work on Collaborative Projects
 * 17:00 - 18:00: Free Time
 * 18:00 - 21:00: Finger Food & Drinks + 4 x Invited Speakers + Panel Session
 ## Wednesday
