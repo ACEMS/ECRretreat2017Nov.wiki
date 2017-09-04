@@ -7,12 +7,12 @@
 | :---- | :------ | :---------- |
 | 8:00 | 9:00 | Breakfast | 
 | 9:00 | 10:00 | Open + Ice Breaker + Project Discussion (Bring 3 things you wish to share about your research and yourself) | 
-| 10:00 | 11:00 | Unconference Project Collaborations | 
-| 11:00 | 12:00 | Unconference Project Collaborations |
+| 10:00 | 11:00 | Work on Project Collaborations | 
+| 11:00 | 12:00 | Work on Project Collaborations |
 | 12:00 | 13:00 | Lunch (combined with student retreat) |
 | 13:00 | 14:00 | Scheduled Focus Group Session (Optional) | 
-| 14:00 | 16:00 | Unconference Project Collaborations | 
-| 15:00 | 16:00 | Unconference Project Collaborations | 
+| 14:00 | 16:00 | Work on Project Collaborations | 
+| 15:00 | 16:00 | Work on Project Collaborations | 
 | 16:00 | 19:00 | BBQ & Games on the Beach | 
 | 19:00 | Late | Free Time | 
 
