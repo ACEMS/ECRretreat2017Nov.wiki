@@ -38,7 +38,9 @@
 | 15:00 | 16:00 | "..." |
 | 16:00 | 17:00 | "..." |
 | 17:00 | 18:00 | Free Time |
-| 18:00 | 21:00 | Finger Food & Drinks + 4 x Invited Speakers + Panel Session |
+| 18:00 | 19:00 | Finger Food & Drinks + 4 x Invited Speakers + Panel Session |
+| 19:00 | 20:00 | "..." |
+| 20:00 | 21:00 | "..." |
 
 ## Wednesday
 
