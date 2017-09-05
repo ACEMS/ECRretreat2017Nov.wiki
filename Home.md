@@ -1,6 +1,11 @@
 # ECR Retreat Programme 2017 (Preliminary Draft)
 ## Sunday
-| 18:00 | Late: Welcome Drinks / Dinner
+
+| Start | End     | Activity    |
+| :---- | :------ | :---------- |
+| 18:00 | Late | Welcome Drinks / Dinner |
+
+
 ## Monday
 
 | Start | End     | Activity    |
@@ -40,4 +45,4 @@
 | 9:00 | 10:00 | Working Groups | 
 | 10:00 | 11:00 | Present Your Week's Work |
 | 11:00 | 12:00 | Closing & Planning for Next Postdoc Retreat |
-| 13:00 | Main Retreat Starts |
+| 13:00 |      | Main Retreat Starts |
