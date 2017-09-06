@@ -40,6 +40,7 @@
 | 18:00 | 19:00 | Finger Food & Drinks + 4 x Invited Speakers + Panel Session* |
 | 19:00 | 20:00 | "..." |
 | 20:00 | 21:00 | "..." |
+
 \* Cross over with student retreat
 ## Wednesday
 
@@ -49,4 +50,5 @@
 | 10:00 | 11:00 | Present Your Week's Work |
 | 11:00 | 12:00 | Closing & Planning for Next Postdoc Retreat |
 | 13:00 |      | Main Retreat Starts |
+
 \* Cross over with student retreat
