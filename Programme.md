@@ -17,8 +17,8 @@
 | 13:00 | 14:00 | Scheduled Focus Group Session (Optional) | 
 | 14:00 | 15:00 | Work on Collaborative Projects | 
 | 15:00 | 16:00 | "..." | 
-| 16:00 | 17:00 | BBQ & Games on the Beach*| | 
-| 17:00 | 18:00 |  "..." | 
+| 16:00 | 17:00 | Speed Dating with PhD Students * | 
+| 17:00 | 18:00 |  BBQ & Games on the Beach* | 
 | 18:00 | 19:00 |  "..." | 
 | 19:00 | Late | Free Time |    
 
@@ -28,9 +28,9 @@
 
 | Start | End     | Activity    |
 | :---- | :------ | :---------- |
-| 9:00 | 10:00 | Speed Dating with PhD Students *| 
-| 10:00 | 11:00 | Work on Collaborative Projects |
-| 11:00 | 12:00 | "..." |
+| 9:00 | 10:00 |Work on Collaborative Projects | 
+| 10:00 | 11:00 | "..." |
+| 11:00 | 12:00 | "..."|
 | 12:00 | 13:00 | Lunch* |
 | 13:00 | 14:00 | IP and Research in Maths & Stats *|
 | 14:00 | 15:00 | Work on Collaborative Projects |
