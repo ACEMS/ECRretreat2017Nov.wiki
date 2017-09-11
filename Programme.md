@@ -17,7 +17,7 @@
 | 13:00 | 14:00 | Scheduled Focus Group Session (Optional) | 
 | 14:00 | 15:00 | Work on Collaborative Projects | 
 | 15:00 | 16:00 | "..." | 
-| 16:00 | 17:00 | Speed Dating with PhD Students * | 
+| 16:00 | 17:00 | Speed "Dating" (mentoring) with PhD Students * | 
 | 17:00 | 18:00 |  BBQ & Games on the Beach* | 
 | 18:00 | 19:00 |  "..." | 
 | 19:00 | Late | Free Time |    
