@@ -14,7 +14,7 @@
 | 10:00 | 11:00 | Work on Collaborative Projects | 
 | 11:00 | 12:00 | "..." |
 | 12:00 | 13:00 | Lunch*| |
-| 13:00 | 14:00 | Scheduled Focus Group Session (Optional) | 
+| 13:00 | 14:00 | Round Table-esk Session (Optional) | 
 | 14:00 | 15:00 | Work on Collaborative Projects | 
 | 15:00 | 16:00 | "..." | 
 | 16:00 | 17:00 | Speed "Dating" (mentoring) with PhD Students * | 
