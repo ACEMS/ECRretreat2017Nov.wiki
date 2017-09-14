@@ -9,7 +9,7 @@ These sessions are built from _your_ ideas, jump over to the [Issues](https://gi
    
 This format is inspired by the [rOpenSci Unconference](http://unconf17.ropensci.org/).    
    
-We've put together some [guidelines]() about building the programme together and some tips on what has made projects successful in past unconference type events. 
+We've put together some [guidelines]() and tips on common features of successful from past unconference type events. 
 
 
 # News & Updates
