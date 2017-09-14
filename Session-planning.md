@@ -6,7 +6,7 @@ An expectation of us as ECRs is that we all have skills and/or ideas to contribu
 
 Please head over to the Issues tab and post a session you'd be willing to lead the development of, whether that's you presenting or asking for others to talk on a topic you're interested in.
 
-We would like to keep things are broad and diverse as possible, so please don't feel this needs to be a traditional talk. Some suggested formats include:
+We would like to keep things as broad and diverse as possible, so please don't feel this needs to be a traditional talk. Some suggested formats include:
 
 * traditional talk
 * fireside chat/panel discussion
