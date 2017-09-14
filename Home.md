@@ -1,6 +1,6 @@
 # Welcome to the ECR Retreat wiki page!
 
-Check out the menu's to the left for the retreat programme and other details. 
+Check out the menu's to the right for the retreat programme and other details. 
 
 ## Building the Programme 
 There are two parts of the programme that we will design and build as a group. They are the **Collaborative Research Projects** and the **focus Group Sessions**.     
