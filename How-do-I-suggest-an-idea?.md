@@ -2,6 +2,15 @@
 
 An expectation of us as ECRs is that we all have skills and/or ideas to contribute to the group. In order to determine sessions to be run during the unstructured periods, we are gathering proposals.
 
+There are two parts of the programme that we will design and build as a group. They are the **Collaborative Research Projects** and the **focus Group Sessions**.     
+    
+These sessions are built from _your_ ideas, jump over to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page to see what people are suggestion and contribute ideas.   
+
+   
+This format is inspired by the [rOpenSci Unconference](http://unconf17.ropensci.org/).    
+   
+We've put together some [guidelines]() and tips on common features of successful projects from past unconference type events. 
+
 ## Suggesting a session
 
 Please head over to the Issues tab and post a session you'd be willing to lead the development of, whether that's you presenting or asking for others to talk on a topic you're interested in.
