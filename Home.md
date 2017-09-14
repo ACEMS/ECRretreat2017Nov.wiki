@@ -16,4 +16,5 @@ We've put together some [guidelines]() and tips on common features of successful
 # News & Updates
 
 * We're currently finalising the programme. Aiming to have everything locked in by the end of September. 
+* Go to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page and post some ideas.
 * For people arriving Sunday and looking to explore the Gold Coast, head over the #postdoc channel on slack to see what others are up to. 
