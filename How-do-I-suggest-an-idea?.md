@@ -9,7 +9,6 @@ These sessions are built from _your_ ideas, jump over to the [Issues](https://gi
    
 This format is inspired by the [rOpenSci Unconference](http://unconf17.ropensci.org/).    
    
-We've put together some [guidelines]() and tips on common features of successful projects from past unconference type events. 
 
 ## Suggesting a session
 
