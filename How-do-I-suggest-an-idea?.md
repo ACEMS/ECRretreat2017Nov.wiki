@@ -3,18 +3,19 @@
 An expectation of us as ECRs is that we all have skills and/or ideas to contribute to the group. In order to determine sessions to be run during the unstructured periods, we are gathering proposals.
 
 There are two parts of the programme that we will design and build as a group. They are: 
-> **Collaborative Research Projects** - Research projects that you are interested in working on collaboratively, these are about addressing a research challenge and in these sessions you will spend time working towards an outcome.    
+> **Collaborative Research Projects** - Research projects you are interested in collaborating on. In these sessions you will spend time working towards an outcome.    
       
-> **focus Group Sessions** - 1 hour sessions around a particular topic or skill. These can be a _traditional talk_, _fireside chat/panel discussion_, _interactive activity_, _teaching a technique or programming language_, _solving an open problem_.   
+> **Focus Group Sessions** - 1 hour sessions around a particular topic or skill. These can be: 
+> * _traditional talk_, 
+> * _fireside chat/panel discussion_,
+> * _interactive activity_, _teaching a technique or programming language_, _solving an open problem_.   
 
   
 This format is inspired by the [rOpenSci Unconference](http://unconf17.ropensci.org/) and these unstructured sessions are built from _your_ ideas, so jump over to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page to see what people are suggestion and contribute to the conversation.   
 
 
-Across the two and half days of the retreat, there is ~8 hours programmed for working on collaborative projects and 2 hours for focus group sessions. 
-
-**it is important that you engage in the conversation, if you want to get some value out of the retreat**        
-   
+Across the two and half days of the retreat, there is ~8 hours programmed for working on collaborative projects and 2 hours for focus group sessions. With this in mind, it's important that you engage with the conversation. 
+        
 
 ## Suggesting an idea for a collaborative project or a focus group session
 
