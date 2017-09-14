@@ -3,7 +3,7 @@
 An expectation of us as ECRs is that we all have skills and/or ideas to contribute to the group. In order to determine sessions to be run during the unstructured periods, we are gathering proposals.
 
 There are two parts of the programme that we will design and build as a group. They are: 
-> **Collaborative Research Projects** - which are research projects that you are interested in working on collaboratively, these are about addressing a research challenge and working towards an outcome
+> **Collaborative Research Projects** - which are research projects that you are interested in working on collaboratively, these are about addressing a research challenge and working towards an outcome.      
 > **focus Group Sessions** which are 1 hour sessions around a particular topic or skill.     
 
   
