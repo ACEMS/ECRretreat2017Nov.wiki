@@ -1,6 +1,6 @@
 # Welcome to the ECR Retreat wiki page!
 
-Check out the menu's to the left for the programme and details, and jump onto the Issues page to add some project ideas. 
+Check out the menu's to the left for the retreat programme and other details, and jump onto the Issues page to add some project ideas. 
 
 ## News & Updates
 
