@@ -8,18 +8,19 @@ There are two parts of the programme that we will design and build as a group. T
 > **Focus Group Sessions** - 1 hour sessions around a particular topic or skill. These can be: 
 > * _traditional talk_, 
 > * _fireside chat/panel discussion_,
-> * _interactive activity_, _teaching a technique or programming language_, _solving an open problem_.   
+> * _interactive activity_, 
+> * _teaching a technique or programming language_,
+> * _solving an open problem_.   
 
   
-This format is inspired by the [rOpenSci Unconference](http://unconf17.ropensci.org/) and these unstructured sessions are built from _your_ ideas, so jump over to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page to see what people are suggestion and contribute to the conversation.   
+This format is inspired by the [rOpenSci Unconference](http://unconf17.ropensci.org/).
 
-
-Across the two and half days of the retreat, there is ~8 hours programmed for working on collaborative projects and 2 hours for focus group sessions. With this in mind, it's important that you engage with the conversation. 
+Across the retreat there is ~8 hours programmed for working on collaborative projects and 2 hours for focus group sessions. With this in mind, it's important that you engage in the conversation, **before the retreat**. 
         
 
 ## Suggesting an idea for a collaborative project or a focus group session
 
-Head over to the Issues tab and post an idea for a collaborative project or a session you are interested in seeing at the retreat. You don't have to present or lead an idea you post -and you aren't committed to it- these are about exploring ideas and finding like research interests.
+Head over to the Issues tab and post an idea for a collaborative project or a session you're interested in seeing at the retreat. You don't have to present or lead an idea you post -and you aren't committed to it- these are about exploring ideas and finding like research interests.
 
 ## Boosting a session
 
