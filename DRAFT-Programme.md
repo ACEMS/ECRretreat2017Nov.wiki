@@ -1,4 +1,4 @@
-# ECR Retreat Programme 2017 (Preliminary Draft)
+# ECR Retreat Programme 2017 
 ## Sunday
 
 | Start | End     | Activity    |
