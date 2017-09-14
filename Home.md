@@ -3,7 +3,8 @@
 Check out the menu's to the left for the retreat programme and other details. 
 
 ## Building the Programme 
-There are two parts of the programme that we will design and build as a group. They are the **Collaborative Research Projects** and the **focus Group Sessions**.   
+There are two parts of the programme that we will design and build as a group. They are the **Collaborative Research Projects** and the **focus Group Sessions**.     
+    
 These sessions are built from _your_ ideas, jump over to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page to see what people are suggestion and contribute ideas.   
 
    
