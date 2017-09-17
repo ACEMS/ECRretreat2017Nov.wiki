@@ -8,10 +8,9 @@ Accomodation is available from Sunday night (October 29th) to Friday morning (No
 ## Travel
 _details coming_ - please feel free to contribute further to this section.    
 
-
-
-**Travel from Gold Coast Airport to Mantra Legends** 
-_details coming - please feel free to contribute to this section. 
+   
+**Travel from Gold Coast Airport to Mantra Legends**    
+_details coming_ - please feel free to contribute to this section. 
 
 
 
