@@ -6,7 +6,7 @@ The retreat this year will be hosted at the [Mantra Legends](http://www.mantrale
 Accomodation is available from Sunday night (October 29th) to Friday morning (November 3rd). Sunday night accomodation will only be booked for you if you have indicated on the registration form that it is required. 
 
 ## Travel
-_details coming - please feel free to contribute further to this section.    
+_details coming_ - please feel free to contribute further to this section.    
 
 
 
