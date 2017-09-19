@@ -12,6 +12,9 @@ _details coming_ - please feel free to contribute further to this section.
 **Travel from Gold Coast Airport to Mantra Legends**    
 _details coming_ - please feel free to contribute to this section. 
 
+## Who covers what costs?
+ACEMS central will cover accomodation and catering at the retreat. Your node is responsible for covering your travel and any other costs.    
+
 
 
 
