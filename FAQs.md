@@ -9,3 +9,6 @@ If you want to use a different email or have any issues, contact [Jessie](https:
 ## I don't have any ideas for projects or discussion sessions. 
 It is not compulsory to come up with your own idea for projects and sessions. Simply comment on any existing ideas that you are interested in.    
 
+## Who covers what costs?
+ACEMS central will cover accomodation and catering at the retreat. Your node is responsible for covering your travel and any other costs.    
+
