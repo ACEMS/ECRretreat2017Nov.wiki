@@ -1,6 +1,6 @@
 # Welcome to the ECR Retreat wiki page!
 
-*REGISTRATIONS WILL CLOSE FRIDAY OCTOBER 6TH*
+*REGISTRATIONS WILL CLOSE FRIDAY OCTOBER 6TH* - [REGISTER HERE](https://www.eventbrite.com/e/acems-ecr-retreat-2017-registration-37026340782)     
 
 Check out the menu's to the right for the retreat programme and other details. 
 
