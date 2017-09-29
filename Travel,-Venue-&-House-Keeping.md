@@ -11,7 +11,8 @@ Please arrange travel through the standard travel procedures at your node. Each 
 **Travel from Gold Coast Airport to Mantra Legends**   
 There are two main options:    
 1. Taxi from airport direct to hotel door ~$60.     
-2. Bus, followed by tram into surfers paradise, and then a one block walk ~$25 - $30. Buses leave every 20 - 30min.       
+2. Bus, followed by tram into surfers paradise, and then a one block walk ~$25 - $30. Buses leave every 20 - 30min.     
+        
 We suggest you share a cab with a friend. Jump onto the Postdoc retreat channel on slack to see who else is arriving at the same time as you.    
 
 ## Who covers what costs?
