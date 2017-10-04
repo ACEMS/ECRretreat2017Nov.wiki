@@ -9,16 +9,20 @@ Accomodation is available from Sunday night (October 29th) to Friday morning (No
 Please arrange travel through the standard travel procedures at your node. Each node is responsible for travel costs to the retreat.    
    
 **Travel from Gold Coast Airport to Mantra Legends**   
-There are two main options:    
+
 1. Taxi from airport direct to hotel door ~$60.     
-2. Bus, followed by tram into surfers paradise, and then a one block walk ~$25 - $30. Buses leave every 20 - 30min.     
+2. Uber from airport direct to hotel door ~$50.
+3. [777 bus from airport, transferring at Broadbeanch South for G-Link tram to Surfers Paradise](https://jp.translink.com.au/plan-your-journey/journey-planner/start-journey?from=Gold%20Coast%20Airport&to=25%20Laycock%20St%2C%20Surfers%20Paradise&startLocationId=LM%3AGold%20Coast%20Airport%20(Airports%20%26%20Airfields)&endLocationId=AD%3A25%20Laycock%20St%2C%20Surfers%20Paradise), and then a one block walk - $3.90 after purchase of [go card](https://translink.com.au/tickets-and-fares/go-card) or $5.70 for a single paper ticket. Buses leave every 15 minutes.
+4. Airport shuttle, bookable through the Mantra Legends reception (07) 5588 7888 
         
-We suggest you share a cab with a friend. Jump onto the Postdoc retreat channel on slack to see who else is arriving at the same time as you.    
+We suggest you share a cab with a friend. Jump onto the `#postdocs` channel on the ACEMS Slack to see who else is arriving at the same time as you.    
+
+**Travel from Brisbane Airport to Mantra Legends**   
+
+If you have chosen to fly to Brisbane, it is probably not feasible to catch a taxi or Uber to the Gold Coast as it's about 90km by car and will take over an hour. Your options are:
+
+1. Airtrain from Brisbane Domestic airport, departing every 15-30 minutes (depending on time of day) between 5am-10pm Monday-Friday, 6am-10pm Saturday, and 6am-9pm Sunday. Alight at Nerang station for a bus to Surfers Paradise. Use the [TransLink journey planner to confirm which bus option is best](https://jp.translink.com.au/plan-your-journey/journey-planner)
+2. Airport shuttle, bookable through the Mantra Legends reception (07) 5588 7888 
 
 ## Who covers what costs?
-ACEMS central will cover accomodation and catering at the retreat. Your node is responsible for covering your travel and any other costs.    
-
-
-
-
- 
+ACEMS central will cover accommodation and catering at the retreat. Your node is responsible for covering your travel and any other costs.
