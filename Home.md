@@ -4,7 +4,14 @@
 
 Check out the menu's to the right for the retreat programme and other details. 
 
-## Building the Programme 
+# News & Updates
+
+* Registrations will close on Friday October 6th. 
+* See the programme [here](https://github.com/ACEMS/ECRretreat2017Nov/wiki/Programme)
+* Go to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page and post some ideas.
+* For people arriving Sunday and looking to explore the Gold Coast, head over the #postdoc channel on slack to see what others are up to. 
+
+## Collaborative Research Projects  
 There are two parts of the programme that we will design and build as a group. They are the **Collaborative Research Projects** and the **focus Group Sessions**.     
     
 These sessions are built from _your_ ideas, jump over to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page to see what people are suggestion and contribute ideas.   
@@ -16,9 +23,3 @@ See the [How do I suggest an idea](https://github.com/ACEMS/ECRretreat2017Nov/wi
 
 Also see the ACEMS Research Themes and What is Frontier Research for some inspiration for project ideas. 
 
-# News & Updates
-
-* Registrations will close on Friday October 6th. 
-* We're currently finalising the programme. Aiming to have everything locked in by the end of September. 
-* Go to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page and post some ideas.
-* For people arriving Sunday and looking to explore the Gold Coast, head over the #postdoc channel on slack to see what others are up to. 
