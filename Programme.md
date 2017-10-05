@@ -36,7 +36,7 @@
 | 10:30 | 11:00 | Work on Collaborative Projects |
 | 11:00 | 12:00 | Work on Collaborative Projects |
 | 12:00 | 13:00 | Lunch* |
-| 13:00 | 14:00 | IP and Research in Maths & Stats* |
+| 13:00 | 14:00 | Julia Workshop |
 | 14:00 | 15:00 | Session (Optional) |
 | 15:00 | 15:30 |  |
 | 15:30 | 16:00 | Afternoon Tea |
