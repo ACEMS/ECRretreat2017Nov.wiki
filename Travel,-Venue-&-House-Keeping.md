@@ -7,6 +7,8 @@ Accomodation is available from Sunday night (October 29th) to Friday morning (No
 
 ## Travel
 Please arrange travel through the standard travel procedures at your node. Each node is responsible for travel costs to the retreat.    
+
+South-east Queensland (including Brisbane and the Gold Coast) use the [go card](https://translink.com.au/tickets-and-fares/go-card) as the primary way of paying for travel. A small deposit is required to [buy the card](https://translink.com.au/tickets-and-fares/go-card/buy-and-top-up) and it can be recharged at 7/11 stores, train stations, tram stops and busway stations, or online. Only Queensland students qualify for a student discount, but the use of the go card is cheaper than the use of single paper tickets. Once you have a go card you will be able to use it on all TransLink trains, buses, ferries and trams.
    
 **Travel from Gold Coast Airport to Mantra Legends**   
 
