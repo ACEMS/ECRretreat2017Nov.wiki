@@ -50,7 +50,7 @@
 
 | Start | End     | Activity    |
 | :---- | :------ | :---------- |
-| 9:00 | 10:00 | Work on Collaborative Projects (Final Preparation Before Presenting to the Group) | 
+| 9:00 | 10:00 | Work on Collaborative Projects (Final preparation before presenting to the group) | 
 | 10:00 | 10:30 | Morning Tea |
 | 10:30 | 11:30 | Group Presentations on Your Week's Work |
 | 11:30 | 12:30 | Closing & Planning for Next Postdoc Retreat |
