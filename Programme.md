@@ -40,7 +40,7 @@
 | 14:00 | 15:00 | Discussion Session: Topic TBC or Introduction to Julia |
 | 15:00 | 15:30 | Discussion Session: Topic TBC or Introduction to Julia |
 | 15:30 | 16:00 | Afternoon Tea |
-| 16:00 | 17:00 | Career Trajectories: Invited Speaker Presentations + Panel Discussions |
+| 16:00 | 17:00 | Career Trajectories: Invited Speaker Presentations + Panel Discussions<br>[Prof. Aurore Delaigle (Uni Melb/ACEMS)](https://acems.org.au/our-people/aurore-delaigle)<br>[Dr. Tomasz Bednarz (CSIRO)](https://au.linkedin.com/in/tomaszpbednarz)<br>[Dr. John Vial (SOUNDelve)](https://au.linkedin.com/in/johnvial)<br>[Dr. Mark Lawrence (AMSI/ACEMS)](https://acems.org.au/our-people/mark-lawrence) |
 | 17:00 | 18:00 | Career Trajectories: Invited Speaker Presentations + Panel Discussions |
 | 18:00 | Late | Social evening with Invited Speakers (The Island, Cnr. Surfer Paradise Blvd & Beach Rd - self catered)|
 
