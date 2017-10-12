@@ -3,7 +3,7 @@
 
 | Start | End     | Activity    |
 | :---- | :------ | :---------- |
-| 18:00 | Late | Welcome Drinks / Dinner|
+| 18:00 | Late | Welcome BBQ (at [Eileen Peters Park](https://www.google.com.au/maps/place/5+Esplanade,+Queensland/@-28.0049404,153.4293357,17z/data=!3m1!4b1!4m12!1m6!3m5!1s0x0:0xa9806b71e3bf699e!2sKurrawa+Park!8m2!3d-28.028072!4d153.4343613!3m4!1s0x6b91050cc0f38e57:0xc16dd882582c454c!8m2!3d-28.004941!4d153.4315497))|
 
 
 ## Monday
@@ -21,7 +21,7 @@
 | 15:30 | 16:00 | Afternoon Tea |
 | 16:00 | 16:30 | Travel to Kurrawa Park (Broadbeach), Tram from Surfers Paradise to Braodbeach (~10min) |
 | 16:30 | 17:00 | Speed Dating with PhD Students |
-| 17:00 | 18:00 |  BBQ & Games on the Beach* | 
+| 17:00 | 18:00 |  BBQ & Games on the Beach* (at [Kurrawa Park](https://www.google.com.au/maps/place/Kurrawa+Park/@-28.028072,153.4343613,15z/data=!4m2!3m1!1s0x0:0xa9806b71e3bf699e?sa=X&ved=0ahUKEwjt7_S98unWAhWFabwKHfYCBPkQ_BIIiAEwDg))| 
 | 18:00 | 19:00 |  BBQ & Games on the Beach* | 
 | 19:00 | Late | Free Time |    
 
