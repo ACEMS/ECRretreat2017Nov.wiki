@@ -3,8 +3,7 @@
 
 | Start | End     | Activity    |
 | :---- | :------ | :---------- |
-| 16:00 | 17:00 | Set-up BBQ & Reserve Space (for Eric and Wilson) |
-| 18:00 | Late | Welcome Drinks / Dinner (Optional)|
+| 18:00 | Late | Welcome Drinks / Dinner|
 
 
 ## Monday
