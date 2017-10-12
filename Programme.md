@@ -42,7 +42,7 @@
 | 15:30 | 16:00 | Afternoon Tea |
 | 16:00 | 17:00 | Career Trajectories: Invited Speaker Presentations + Panel Discussions |
 | 17:00 | 18:00 | Career Trajectories: Invited Speaker Presentations + Panel Discussions |
-| 18:00 | Late | Drinks at the Pub with Invited Speakers (The Island, Cnr. Surfer Paradise Blvd & Beach Rd)|
+| 18:00 | Late | Social evening with Invited Speakers (The Island, Cnr. Surfer Paradise Blvd & Beach Rd - self catered)|
 
 \* Cross over with student retreat
 ## Wednesday
