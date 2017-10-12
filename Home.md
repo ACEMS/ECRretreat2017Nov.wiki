@@ -1,15 +1,14 @@
 # Welcome to the ECR Retreat wiki page!
 
-*REGISTRATIONS WILL CLOSE FRIDAY OCTOBER 6TH* - [REGISTER HERE](https://www.eventbrite.com/e/acems-ecr-retreat-2017-registration-37026340782)     
+*REGISTRATIONS IS NOW CLOSED!*     
 
 Check out the menu's to the right for the retreat programme and other details. 
 
 # News & Updates
 
-* Registrations will close on Friday October 6th. 
 * See the programme [here](https://github.com/ACEMS/ECRretreat2017Nov/wiki/Programme)
 * Go to the [Issues](https://github.com/ACEMS/ECRretreat2017Nov/issues) page and post some ideas.
-* For people arriving Sunday and looking to explore the Gold Coast, head over the #postdoc channel on slack to see what others are up to. 
+* Bring some game for the beach 
 
 ## Collaborative Research Projects  
 There are two parts of the programme that we will design and build as a group. They are the **Collaborative Research Projects** and the **focus Group Sessions**.     
