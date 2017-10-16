@@ -18,10 +18,10 @@
 | 13:00 | 14:00 | Discussion Session: Best Practice in Undergraduate Lecturing/Teaching | 
 | 14:00 | 15:00 | Work on Collaborative Projects | 
 | 15:00 | 15:30 | Work on Collaborative Projects | 
-| 15:30 | 16:00 | Afternoon Tea |
-| 16:00 | 16:30 | Travel to Kurrawa Park (Broadbeach), Tram from Surfers Paradise to Braodbeach (~10min) |
-| 16:30 | 17:00 | Speed Dating with PhD Students |
-| 17:00 | 18:00 |  BBQ & Games on the Beach* (at [Kurrawa Park](https://www.google.com.au/maps/place/Kurrawa+Park/@-28.028072,153.4343613,15z/data=!4m2!3m1!1s0x0:0xa9806b71e3bf699e?sa=X&ved=0ahUKEwjt7_S98unWAhWFabwKHfYCBPkQ_BIIiAEwDg))| 
+| 15:30 | 16:00 | Travel to Kurrawa Park (Broadbeach), Tram from Surfers Paradise to Braodbeach (~10min) |
+| 16:00 | 16:30 | Speed Dating with PhD Students |
+| 16:30 | 17:00 |  BBQ & Games on the Beach* (at [Kurrawa Park](https://www.google.com.au/maps/place/Kurrawa+Park/@-28.028072,153.4343613,15z/data=!4m2!3m1!1s0x0:0xa9806b71e3bf699e?sa=X&ved=0ahUKEwjt7_S98unWAhWFabwKHfYCBPkQ_BIIiAEwDg))| 
+| 17:00 | 18:00 | BBQ & Games on the Beach*|   
 | 18:00 | 19:00 |  BBQ & Games on the Beach* | 
 | 19:00 | Late | Free Time |    
 
