@@ -5,6 +5,7 @@
 | :---- | :------ | :---------- |
 | from 15:00 | | Welcome BBQ (at [Eileen Peters Park](https://www.google.com.au/maps/place/5+Esplanade,+Queensland/@-28.0049404,153.4293357,17z/data=!3m1!4b1!4m12!1m6!3m5!1s0x0:0xa9806b71e3bf699e!2sKurrawa+Park!8m2!3d-28.028072!4d153.4343613!3m4!1s0x6b91050cc0f38e57:0xc16dd882582c454c!8m2!3d-28.004941!4d153.4315497))|
 
+Please note that [public consumption of alcohol is illegal in Queensland](https://mypolice.qld.gov.au/goldcoast/2015/12/19/drinking-public-place-think/) and punishable by a $117 fine.
 
 ## Monday
 
