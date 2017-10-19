@@ -1,8 +1,8 @@
 # Welcome to the ECR Retreat wiki page!
 
-*REGISTRATIONS IS NOW CLOSED!*     
+*REGISTRATIONS ARE NOW CLOSED!*     
 
-Check out the menu's to the right for the retreat programme and other details. 
+Check out the menus to the right for the retreat programme and other details. If you need to contact one of the organisers, our contact details are [here](https://github.com/ACEMS/ECRretreat2017Nov/wiki/Contact-Us)
 
 # News & Updates
 
