@@ -11,7 +11,7 @@ Please note that [public consumption of alcohol is illegal in Queensland](https:
 
 | Start | End     | Activity    |
 | :---- | :------ | :---------- |
-| 9:00 | 10:00 | Welcome + Introductions (Kerrie Mengersen) |
+| 9:00 | 10:00 | Welcome + Introductions + Identifying Research Projects|
 | 10:00 | 10:30 | Morning Tea |
 | 10:30 | 11:00 | Facilitated Discussion of Project Ideas | 
 | 11:00 | 12:00 | Work on Collaborative Projects |
