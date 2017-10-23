@@ -53,6 +53,6 @@ Please note that [public consumption of alcohol is illegal in Queensland](https:
 | 10:00 | 10:30 | Morning Tea |
 | 10:30 | 11:30 | Group Presentations on Your Week's Work |
 | 11:30 | 12:30 | Closing & Planning for Next Postdoc Retreat |
-| 13:00 |      | Main Retreat Starts |
+| 14:00 |       | Main Retreat Starts |
 
 \* Cross over with student retreat
