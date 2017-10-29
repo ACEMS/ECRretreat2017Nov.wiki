@@ -7,7 +7,7 @@
 
 Please note that [public consumption of alcohol is illegal in Queensland](https://mypolice.qld.gov.au/goldcoast/2015/12/19/drinking-public-place-think/) and punishable by a $117 fine.
 
-## Monday
+## Monday (Level 1, Apollo room 2 and 3)
 
 | Start | End     | Activity    |
 | :---- | :------ | :---------- |
