@@ -1,8 +1,5 @@
 ## Welcome to Surfers Paradise!
 
-__The first day is over. Thanks to everyone for participating yesterday__ 
-
-
 
 # News & Updates
 
