@@ -2,6 +2,5 @@
 ### [Programme](https://github.com/ACEMS/ECRretreat2017Nov/wiki/Programme)
 ### [How do I suggest an idea?](https://github.com/ACEMS/ECRretreat2017Nov/wiki/How-do-I-suggest-an-idea%3F)
 ### [Contact Us](https://github.com/ACEMS/ECRretreat2017Nov/wiki/Contact-us)
-### [ACEMS Research Themes & Frontier Research](https://github.com/ACEMS/ECRretreat2017Nov/wiki/ACEMS-Research-Themes)
 ### [Travel, Venue & House Keeping](https://github.com/ACEMS/ECRretreat2017Nov/wiki/Travel,-Venue-&-House-Keeping)
 ### [FAQs](https://github.com/ACEMS/ECRretreat2017Nov/wiki/FAQs)
