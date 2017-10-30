@@ -39,7 +39,7 @@ Please note that [public consumption of alcohol is illegal in Queensland](https:
 | 12:00 | 13:00 | Lunch* |
 | 13:00 | 14:00 | Introduction to Julia* |
 | 14:00 | 15:00 | Workshop Session: GitHub & R packaging |
-| 15:00 | 15:30 | Discussion Session: GitHub & R packaging |
+| 15:00 | 15:30 | Workshop Session: GitHub & R packaging |
 | 15:30 | 16:00 | Afternoon Tea |
 | 16:00 | 18:00 | Career Trajectories: Invited Speaker Presentations<br>[Prof. Aurore Delaigle (Uni Melb/ACEMS)](https://acems.org.au/our-people/aurore-delaigle)<br>[Dr. John Vial (SOUNDelve)](https://au.linkedin.com/in/johnvial)<br>[Dr. Mark Lawrence (AMSI/ACEMS)](https://acems.org.au/our-people/mark-lawrence) |
 | 18:00 | Late | Social evening with Invited Speakers (The Island, Cnr. Surfer Paradise Blvd & Beach Rd - self catered)|
